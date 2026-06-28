@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Meme Maker AI",
-  description: "Type anything, get a meme. AI-powered meme generator.",
+  title: "Subscription Audit",
+  description: "Find every recurring charge in your bank statement — and which ones to cut",
 };
 
 export default function RootLayout({
